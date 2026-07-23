@@ -1,0 +1,72 @@
+========================================================
+  METTRE EN LIGNE TON SITE (GRATUIT) POUR L'AUDIT TIKTOK
+========================================================
+
+Objectif : avoir un vrai site a toi (https://TON-PSEUDO.github.io)
+pour verifier ton domaine chez TikTok et heberger les pages legales.
+
+--------------------------------------------------------
+ETAPE 1 — Creer un compte GitHub (gratuit, 2 min)
+--------------------------------------------------------
+1. Va sur  https://github.com/signup
+2. Choisis un identifiant (= "TON-PSEUDO"). Retiens-le, il fera
+   l'adresse de ton site.  Ex : si pseudo = clipfrance
+   -> site = https://clipfrance.github.io
+
+--------------------------------------------------------
+ETAPE 2 — Creer le depot du site
+--------------------------------------------------------
+1. Clique sur le "+" en haut a droite -> "New repository"
+2. Repository name :  TON-PSEUDO.github.io
+   (EXACTEMENT ton pseudo + ".github.io", tout en minuscules)
+3. Coche "Public"
+4. Clique "Create repository"
+
+--------------------------------------------------------
+ETAPE 3 — Mettre les fichiers en ligne
+--------------------------------------------------------
+1. Sur la page du depot : "Add file" -> "Upload files"
+2. Glisse TOUS les fichiers de ce dossier :
+     - index.html
+     - privacy.html
+     - terms.html
+     - callback.html
+   ET le fichier de verification que TikTok t'a donne
+     (ex : tiktokXXXXXXXX.txt)
+3. En bas : clique "Commit changes"
+
+--------------------------------------------------------
+ETAPE 4 — Verifier que le site est en ligne (1-2 min)
+--------------------------------------------------------
+Ouvre dans ton navigateur :
+   https://TON-PSEUDO.github.io
+Tu dois voir la page "Shorts Maker".
+(Si erreur 404, attends 1-2 min et rafraichis.)
+
+--------------------------------------------------------
+ETAPE 5 — Verifier le domaine chez TikTok
+--------------------------------------------------------
+- URL a verifier :        https://TON-PSEUDO.github.io/
+- Le fichier de verif doit etre accessible a :
+      https://TON-PSEUDO.github.io/tiktokXXXXXXXX.txt
+- Reviens sur TikTok et clique "Verifier".
+
+--------------------------------------------------------
+ETAPE 6 — Mettre l'adresse de redirection
+--------------------------------------------------------
+Dans le Kit de connexion TikTok, mets comme URI de redirection :
+   https://TON-PSEUDO.github.io/callback.html
+(et on la mettra aussi dans Shorts Maker, page Comptes)
+
+--------------------------------------------------------
+ETAPE 7 — Pages legales pour l'audit
+--------------------------------------------------------
+- Politique de confidentialite : https://TON-PSEUDO.github.io/privacy.html
+- Conditions d'utilisation :     https://TON-PSEUDO.github.io/terms.html
+
+NB : dans index.html / privacy.html / terms.html, remplace
+"REMPLACE-PAR-TON-EMAIL@exemple.com" par ton vrai email
+(tu peux editer directement sur GitHub : clique le fichier -> crayon).
+
+Quand tout est en ligne et le domaine verifie, dis-le-moi :
+je finalise le dossier d'audit avec toi.
